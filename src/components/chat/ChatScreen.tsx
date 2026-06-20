@@ -112,7 +112,7 @@ export default function ChatScreen({ onToggleSidebar }: { onToggleSidebar?: () =
     try {
       let data;
       if (currentInput) {
-        const response = await fetch("http://localhost:5000/chat", {
+        const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/chat`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ message: currentInput, session_id: getSessionId() }),
@@ -149,7 +149,7 @@ export default function ChatScreen({ onToggleSidebar }: { onToggleSidebar?: () =
     setLoading(true);
     console.log("FROM HANDLE EDIT");
     try {
-      const response = await fetch("http://localhost:5000/chat", {
+     const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: text, session_id: getSessionId() }),
@@ -171,7 +171,7 @@ export default function ChatScreen({ onToggleSidebar }: { onToggleSidebar?: () =
     console.log("FROM HANDLE REGENERATE");
 
     try {
-      const response = await fetch("http://localhost:5000/chat", {
+      const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: userMessage.content, session_id: getSessionId() }),
@@ -319,7 +319,7 @@ export default function ChatScreen({ onToggleSidebar }: { onToggleSidebar?: () =
                   setLoading(true);
                   console.log("FROM REGENERATE");
                   try {
-                    const response = await fetch("http://localhost:5000/chat", {
+                    const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/chat`, {
                       method: "POST",
                       headers: { "Content-Type": "application/json" },
                       body: JSON.stringify({ message: text, session_id: getSessionId() }),
@@ -480,7 +480,7 @@ export default function ChatScreen({ onToggleSidebar }: { onToggleSidebar?: () =
                         formData.append("audio", audioBlob, "recording.webm");
 
                         try {
-                          const response = await fetch("http://localhost:5000/voice/listen", {
+                          const response = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/voice/listen`, {
                             method: "POST",
                             body: formData,
                           });

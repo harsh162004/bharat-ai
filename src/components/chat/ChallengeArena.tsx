@@ -340,7 +340,7 @@ useEffect(() => {
   const fetchQuestions = async (topic: string, diff: Difficulty, count: number) => {
     setLoadingQ(true);
     try {
-      const res = await fetch("http://localhost:5000/learning/quiz", {
+     const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/learning/quiz`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ topic, difficulty: diff, count, agent: "exam_coach" }),

@@ -244,7 +244,7 @@ RULES:
     if (rapidFire) setRapidActive(true);
 
     try {
-      const res = await fetch("http://localhost:5000/learning/chat", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/learning/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -345,7 +345,7 @@ RULES:
         content: m.content,
       }));
 
-      const res = await fetch("http://localhost:5000/learning/chat", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/learning/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -447,7 +447,7 @@ RULES:
         ? "That was the last answer. Now generate the FINAL REPORT."
         : "Evaluate my answer, give feedback, then ask the next question.";
 
-      const res = await fetch("http://localhost:5000/learning/chat", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/learning/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

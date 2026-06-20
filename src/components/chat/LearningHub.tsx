@@ -1285,7 +1285,7 @@ useEffect(() => {
     setQuiz({ questions: [], current: 0, selected: null, answers: [], timeLeft: quizTimePerQuestion, phase: "loading", topicMsg });
 
     try {
-      const res = await fetch("http://localhost:5000/learning/quiz", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/learning/quiz`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ topic: topicMsg, agent: currentAgent }),
@@ -1435,7 +1435,7 @@ setStep("loading");
 }));
 
     try {
-      const res = await fetch("http://localhost:5000/learning/chat", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/learning/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
@@ -1462,7 +1462,7 @@ setStep("loading");
     setMessages(prev => prev.slice(0, msgIndex));
     setLoading(true);
     try {
-      const res = await fetch("http://localhost:5000/learning/chat", {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/learning/chat`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
