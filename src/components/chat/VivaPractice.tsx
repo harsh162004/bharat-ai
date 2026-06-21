@@ -584,7 +584,7 @@ RULES:
           </div>
         </div>
 
-        <div className="relative z-10 flex-1 flex-grow overflow-y-auto p-4 sm:p-6 space-y-6 sm:space-y-8">
+        <div className="relative z-10 flex-1 flex-grow overflow-y-auto scrollbar-none scrollbar-none scrollbar-none scrollbar-none p-4 sm:p-6 space-y-6 sm:space-y-8">
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -912,7 +912,7 @@ RULES:
           </div>
         </div>
 
-        <div className="relative z-10 flex-1 flex-grow overflow-y-auto p-4 sm:p-6 space-y-4 sm:space-y-6">
+        <div className="relative z-10 flex-1 flex-grow overflow-y-auto scrollbar-none scrollbar-none scrollbar-none scrollbar-none p-4 sm:p-6 space-y-4 sm:space-y-6">
 
           <motion.div
             initial={{ scale: 0.9, opacity: 0, y: 20 }}
@@ -1173,7 +1173,7 @@ RULES:
         </motion.button>
       </div>
 
-      <div ref={scrollRef} className="relative z-10 flex-1 flex-grow overflow-y-auto px-3 sm:px-4 py-4 sm:py-5 space-y-4 sm:space-y-5">
+      <div ref={scrollRef} className="relative z-10 flex-1 flex-grow overflow-y-auto scrollbar-none scrollbar-none scrollbar-none scrollbar-none px-3 sm:px-4 py-4 sm:py-5 space-y-4 sm:space-y-5">
         {messages.map((msg, index) => (
           <motion.div
             key={msg.id}
