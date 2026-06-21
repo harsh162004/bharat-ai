@@ -185,7 +185,6 @@ animate={forceShow ? { width: "100%" } : { width: collapsed ? 100 : 320 }}
   collapsed={collapsed}
   forceShow={forceShow}
   onClick={() => router.push("/chat")}
-  onClose={onClose}
 />
 
 <NavItem
@@ -199,7 +198,7 @@ animate={forceShow ? { width: "100%" } : { width: collapsed ? 100 : 320 }}
   collapsed={collapsed}
   forceShow={forceShow}
   onClick={() => setShowLearningPopup(true)}
-  onClose={onClose}
+
 />
 <NavItem
   icon={
@@ -212,7 +211,6 @@ animate={forceShow ? { width: "100%" } : { width: collapsed ? 100 : 320 }}
   collapsed={collapsed}
   forceShow={forceShow}
   onClick={() => setShowViva(true)}
-  onClose={onClose}
 />
 
 <NavItem
@@ -226,7 +224,7 @@ animate={forceShow ? { width: "100%" } : { width: collapsed ? 100 : 320 }}
   collapsed={collapsed}
   forceShow={forceShow}
   onClick={() => setShowChallenge(true)}
-  onClose={onClose}
+
 />
 </div>
 
